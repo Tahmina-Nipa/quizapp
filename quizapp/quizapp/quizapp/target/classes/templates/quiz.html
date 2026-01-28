@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Quiz</title></head>
+<body>
+<h2>বাংলা ইতিহাস কুইজ</h2>
+<form th:action="@{/submit-quiz}" method="post">
+
+    <p>১. বাংলাদেশের মুক্তিযুদ্ধ শুরু হয় কবে?</p>
+    <input type="radio" name="q1" value="ক" required /> ক. ২৬ মার্চ ১৯৭১<br/>
+    <input type="radio" name="q1" value="খ" /> খ. ২১ ফেব্রুয়ারি ১৯৫২<br/>
+    <input type="radio" name="q1" value="গ" /> গ. ১৬ ডিসেম্বর ১৯৭১<br/>
+    <input type="radio" name="q1" value="ঘ" /> ঘ. ১৫ আগস্ট ১৯৭৫<br/>
+
+    <p>২. ভাষা আন্দোলনের শহীদদের স্মরণে শহীদ মিনার নির্মিত হয় কবে?</p>
+    <input type="radio" name="q2" value="ক" required /> ক. ২৩ ফেব্রুয়ারি ১৯৫২<br/>
+    <input type="radio" name="q2" value="খ" /> খ. ২১ ফেব্রুয়ারি ১৯৫৩<br/>
+    <input type="radio" name="q2" value="গ" /> গ. ২৬ মার্চ ১৯৭১<br/>
+    <input type="radio" name="q2" value="ঘ" /> ঘ. ১৬ ডিসেম্বর ১৯৭১<br/>
+
+    <br/><button type="submit">জমা দিন</button>
+</form>
+</body>
+</html>
